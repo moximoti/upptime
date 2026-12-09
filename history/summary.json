@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/dsm.timovolkmann.de.ico",
     "slug": "dsm",
     "status": "down",
-    "uptime": "5.64%",
+    "uptime": "5.63%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 639,
+      "2026-12-09": 651,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -379,8 +380,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -389,7 +389,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/minio.timovolkmann.de.ico",
     "slug": "minio",
     "status": "down",
-    "uptime": "6.30%",
+    "uptime": "6.29%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -400,7 +400,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 639,
+      "2026-12-09": 651,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -763,8 +764,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -779,10 +779,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1013,
-    "timeDay": 594,
-    "timeWeek": 594,
-    "timeMonth": 599,
-    "timeYear": 625,
+    "timeDay": 460,
+    "timeWeek": 561,
+    "timeMonth": 588,
+    "timeYear": 624,
     "dailyMinutesDown": {}
   },
   {
@@ -796,10 +796,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 813,
-    "timeDay": 625,
-    "timeWeek": 728,
-    "timeMonth": 717,
+    "time": 812,
+    "timeDay": 614,
+    "timeWeek": 703,
+    "timeMonth": 712,
     "timeYear": 828,
     "dailyMinutesDown": {
       "2026-04-29": 22,
@@ -818,9 +818,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.79%",
     "time": 1135,
-    "timeDay": 1033,
-    "timeWeek": 1030,
-    "timeMonth": 1045,
+    "timeDay": 842,
+    "timeWeek": 985,
+    "timeMonth": 1031,
     "timeYear": 1154,
     "dailyMinutesDown": {
       "2026-04-11": 48,
@@ -840,18 +840,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/dq-images.t10n.de.ico",
     "slug": "t10n-services-dynamic-image-cdn-das-quartier",
     "status": "down",
-    "uptime": "48.81%",
+    "uptime": "48.78%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 138,
-    "timeDay": 60,
-    "timeWeek": 56,
-    "timeMonth": 65,
-    "timeYear": 111,
+    "time": 137,
+    "timeDay": 32,
+    "timeWeek": 55,
+    "timeMonth": 64,
+    "timeYear": 110,
     "dailyMinutesDown": {
-      "2026-12-08": 639,
+      "2026-12-09": 651,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -1214,8 +1215,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   }
 ]
