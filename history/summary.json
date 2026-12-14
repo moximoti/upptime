@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-13": 777,
+      "2026-12-14": 815,
+      "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -379,8 +380,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   },
   {
@@ -400,7 +400,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-13": 777,
+      "2026-12-14": 815,
+      "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -763,8 +764,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   },
   {
@@ -779,9 +779,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1002,
-    "timeDay": 496,
-    "timeWeek": 577,
-    "timeMonth": 591,
+    "timeDay": 765,
+    "timeWeek": 605,
+    "timeMonth": 599,
     "timeYear": 623,
     "dailyMinutesDown": {}
   },
@@ -797,10 +797,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 813,
-    "timeDay": 453,
-    "timeWeek": 678,
-    "timeMonth": 720,
-    "timeYear": 826,
+    "timeDay": 936,
+    "timeWeek": 731,
+    "timeMonth": 730,
+    "timeYear": 827,
     "dailyMinutesDown": {
       "2026-04-29": 22,
       "2026-04-30": 148
@@ -817,11 +817,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.79%",
-    "time": 1135,
-    "timeDay": 954,
-    "timeWeek": 947,
-    "timeMonth": 1028,
-    "timeYear": 1152,
+    "time": 1136,
+    "timeDay": 1415,
+    "timeWeek": 1035,
+    "timeMonth": 1042,
+    "timeYear": 1153,
     "dailyMinutesDown": {
       "2026-04-11": 48,
       "2026-04-12": 36,
@@ -840,18 +840,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/dq-images.t10n.de.ico",
     "slug": "t10n-services-dynamic-image-cdn-das-quartier",
     "status": "down",
-    "uptime": "48.68%",
+    "uptime": "48.66%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 136,
-    "timeDay": 34,
-    "timeWeek": 43,
-    "timeMonth": 61,
-    "timeYear": 109,
+    "timeDay": 43,
+    "timeWeek": 44,
+    "timeMonth": 60,
+    "timeYear": 108,
     "dailyMinutesDown": {
-      "2026-12-13": 777,
+      "2026-12-14": 815,
+      "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -1214,8 +1215,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   }
 ]
